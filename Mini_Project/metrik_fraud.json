@@ -1,0 +1,35 @@
+{
+  "terbaik": "Random Forest",
+  "threshold": 0.68,
+  "metrik": {
+    "Logistic Regression": {
+      "akurasi": 0.9733333333333334,
+      "precision": 0.6627906976744186,
+      "recall": 0.95,
+      "f1": 0.7808219178082192,
+      "pr_auc": 0.9293101788971994,
+      "roc_auc": 0.9958771929824561
+    },
+    "Random Forest": {
+      "akurasi": 0.99,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "pr_auc": 0.9885758169115362,
+      "roc_auc": 0.9994152046783626
+    },
+    "Gradient Boosting": {
+      "akurasi": 0.9925,
+      "precision": 0.9047619047619048,
+      "recall": 0.95,
+      "f1": 0.926829268292683,
+      "pr_auc": 0.9794613929405046,
+      "roc_auc": 0.9989181286549708
+    }
+  },
+  "pada_threshold": {
+    "precision": 0.9193548387096774,
+    "recall": 0.95,
+    "f1": 0.9344262295081968
+  }
+}
